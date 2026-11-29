@@ -1,0 +1,17 @@
+<svg xml:lang="zh-CN" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330" role="img" aria-labelledby="title desc">
+<title id="title">InsightFlow 分析流程</title><desc id="desc">从上往下阅读：用户提交问题和表格，规划模块分解任务，执行模块检查数据并分析，评审后生成报告。各智能体共享状态和工具注册表。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#46585a"/></marker></defs>
+<rect width="360" height="330" rx="10" fill="#fcfbf6"/>
+<text x="180" y="20" text-anchor="middle" dominant-baseline="middle" fill="#2d3940" font-family="Arial, sans-serif" font-size="17" font-weight="600">问题 + CSV / Excel</text>
+<path d="M180 33V46" fill="none" stroke="#46585a" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="31" y="47" width="298" height="42" rx="6" fill="#f5dfce" stroke="#687776" stroke-width="1.2"/><text x="180.0" y="61.0" text-anchor="middle" dominant-baseline="middle" fill="#2d3940" font-family="Arial, sans-serif" font-size="16" font-weight="600">规划</text><text x="180.0" y="80.0" text-anchor="middle" dominant-baseline="middle" fill="#2d3940" font-family="Arial, sans-serif" font-size="13" font-weight="400">任务分解</text>
+<path d="M180 90V105" fill="none" stroke="#46585a" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="31" y="106" width="298" height="50" rx="6" fill="#f5ecbb" stroke="#687776" stroke-width="1.2"/><text x="180.0" y="124.0" text-anchor="middle" dominant-baseline="middle" fill="#2d3940" font-family="Arial, sans-serif" font-size="16" font-weight="600">执行</text><text x="180.0" y="143.0" text-anchor="middle" dominant-baseline="middle" fill="#2d3940" font-family="Arial, sans-serif" font-size="13" font-weight="400">数据质量 · 统计分析 · 提炼发现</text>
+<path d="M180 157V172" fill="none" stroke="#46585a" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="31" y="173" width="298" height="40" rx="6" fill="#d9e9e7" stroke="#687776" stroke-width="1.2"/><text x="180.0" y="186.0" text-anchor="middle" dominant-baseline="middle" fill="#2d3940" font-family="Arial, sans-serif" font-size="16" font-weight="600">评审</text><text x="180.0" y="205.0" text-anchor="middle" dominant-baseline="middle" fill="#2d3940" font-family="Arial, sans-serif" font-size="13" font-weight="400">审核分析结果</text>
+<path d="M180 214V229" fill="none" stroke="#46585a" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="31" y="230" width="298" height="40" rx="6" fill="#e5deed" stroke="#687776" stroke-width="1.2"/><text x="180.0" y="243.0" text-anchor="middle" dominant-baseline="middle" fill="#2d3940" font-family="Arial, sans-serif" font-size="16" font-weight="600">报告生成</text><text x="180.0" y="262.0" text-anchor="middle" dominant-baseline="middle" fill="#2d3940" font-family="Arial, sans-serif" font-size="13" font-weight="400">带来源引用的 Markdown 报告</text>
+<path d="M19 48H12V270H19" fill="none" stroke="#708182" stroke-width="1.4"/>
+<path d="M12 270v31h18" fill="none" stroke="#708182" stroke-width="1.4"/>
+<rect x="31" y="285" width="298" height="32" rx="6" fill="#e3eaf1" stroke="#687776" stroke-width="1.2"/><text x="180.0" y="301.0" text-anchor="middle" dominant-baseline="middle" fill="#2d3940" font-family="Arial, sans-serif" font-size="16" font-weight="600">共享状态与工具注册表</text>
+</svg>

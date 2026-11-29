@@ -19,6 +19,13 @@ nav,.contacts,.project-access{display:flex;flex-wrap:wrap;align-items:center}
 nav{gap:26px;font-size:14px}
 nav a:hover{text-decoration:underline}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,32%);align-items:center;gap:7%;padding:56px 0 50px}
+.language-switch{display:flex;align-items:center;gap:9px;margin:0 0 6px;font-size:14px}
+.language-switch a{display:inline-flex;align-items:center;min-height:30px;text-decoration:none}
+.language-switch a[aria-current="page"]{font-weight:700;text-decoration:underline}
+.language-switch a:hover{text-decoration:underline}
+.language-switch span{color:var(--muted)}
+html:lang(zh-CN) body{font-family:"DM Sans","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}
+html:lang(zh-CN) h2,html:lang(zh-CN) h3{font-family:var(--serif),"Songti SC","SimSun",serif}
 h1,h2,h3,p,dl,dd{margin:0}
 h1,h2,h3{font-family:var(--serif);color:var(--ink)}
 h1{font:400 clamp(76px,7.8vw,108px)/1.05 Allura,"Brush Script MT",cursive;letter-spacing:0;margin:0 0 10px}
@@ -71,8 +78,8 @@ figcaption{margin-top:4px;font-size:12px;color:var(--muted)}
 @media(max-width:620px){
  .wrap{width:calc(100% - 36px)}.mast-inner{min-height:58px;gap:12px}nav{display:none}
  .hero{grid-template-columns:minmax(0,1fr) 104px;gap:0 14px;padding:30px 0 27px;align-items:start}
- .hero-copy{display:contents}h1{grid-column:1;align-self:center;font-size:clamp(52px,13vw,78px);margin:0}
- .portrait{grid-column:2;grid-row:1;height:100px;align-self:center;object-position:58% 64%}
+ .hero-copy{display:contents}.language-switch{grid-column:1;grid-row:1;align-self:end;margin:0}h1{grid-column:1;grid-row:2;align-self:center;font-size:clamp(52px,13vw,78px);margin:0}
+ .portrait{grid-column:2;grid-row:1/3;height:100px;align-self:center;object-position:58% 64%}
  .intro,.contacts{grid-column:1/-1}.intro{margin:15px 0 10px}.contacts{gap:6px 14px;font-size:13px}
  .section{grid-template-columns:1fr;gap:16px;padding:24px 0}h2{font-size:27px}h3{font-size:21px}.entry-head{column-gap:8px}.date{font-size:12px}
  .job,.entry-grid{grid-template-columns:36px minmax(0,1fr);gap:11px}.job>img{width:36px;height:36px;padding:3px}
@@ -81,7 +88,7 @@ figcaption{margin-top:4px;font-size:12px;color:var(--muted)}
 @page{size:A4;margin:13mm 15mm}
 @media print{
  body{background:white;font-size:9.6pt;line-height:1.32;color:#263439}
- .wrap{width:100%;max-width:none}.mast,.skip,footer{display:none}
+ .wrap{width:100%;max-width:none}.mast,.skip,footer,.language-switch{display:none}
  .hero{display:grid;grid-template-columns:1fr 105px;gap:20px;padding:0 0 12px}
  .hero-copy{display:block}.portrait{width:105px;height:119px;grid-column:auto;grid-row:auto}
  h1{font-size:34pt;margin:0 0 3px}.intro{margin:6px 0}.contacts,.project-access,.text-link{font-size:8.5pt}
