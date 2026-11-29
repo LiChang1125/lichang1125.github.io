@@ -1,33 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 295" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 352" role="img" aria-labelledby="title desc">
   <title id="title">Abstaining depth-wise attention</title>
-  <desc id="desc">Read the solid arrows from bottom to top. Prior-layer scores and a zero null logit feed Softmax₁. The resulting routing weights determine the weighted history. A dashed teal arrow shows the proposed influence of token-level abstention on the routing weights.</desc>
-  <defs>
-    <marker id="solid-tip" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L14 7 0 14Z" fill="#203441"/></marker>
-    <marker id="dashed-tip" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L14 7 0 14Z" fill="#086962"/></marker>
-  </defs>
-  <rect width="360" height="295" rx="10" fill="#fcfbf6"/>
+  <desc id="desc">Two separate upward arrows connect the prior-layer scores and the null logit to Softmax₁. Routing weights then determine the weighted history. The dashed teal arrow indicates the proposed influence of token-level abstention.</desc>
+  <rect width="380" height="352" rx="10" fill="#fcfbf6"/>
   <g stroke="#708181" stroke-width="1.2">
-    <rect x="18" y="13" width="192" height="35" rx="6" fill="#e8e2ed"/>
-    <rect x="18" y="93" width="192" height="39" rx="6" fill="#f4ddca"/>
-    <rect x="18" y="179" width="192" height="36" rx="6" fill="#f6edbd"/>
-    <rect x="10" y="250" width="148" height="34" rx="6" fill="#d8e9e6"/>
-    <rect x="177" y="250" width="158" height="34" rx="6" fill="#e5e9ed"/>
-    <rect x="234" y="163" width="117" height="51" rx="6" fill="#dce8f2"/>
+    <rect x="17" y="12" width="190" height="36" rx="6" fill="#e8e2ed"/>
+    <rect x="17" y="100" width="190" height="48" rx="6" fill="#f4ddca"/>
+    <rect x="258" y="100" width="112" height="48" rx="6" fill="#dce8f2"/>
+    <rect x="17" y="203" width="346" height="41" rx="6" fill="#f6edbd"/>
+    <rect x="10" y="303" width="166" height="38" rx="6" fill="#d8e9e6"/>
+    <rect x="204" y="303" width="166" height="38" rx="6" fill="#e5e9ed"/>
   </g>
-  <g fill="none" stroke="#203441" stroke-width="3.4" stroke-linejoin="round" marker-end="url(#solid-tip)">
-    <path d="M114 91V53"/>
-    <path d="M114 177V137"/>
-    <path d="M83 248V220"/>
-    <path d="M256 248V238H174V220"/>
-  </g>
-  <path d="M292 161V112H216" fill="none" stroke="#086962" stroke-width="3.4" stroke-dasharray="7 4" stroke-linejoin="round" marker-end="url(#dashed-tip)"/>
-  <g font-family="Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#273941">
-    <text x="114" y="31">Weighted history</text>
-    <text x="114" y="113">Depth routing weights</text>
-    <text x="114" y="198">Softmax₁</text>
-    <text x="84" y="268">Prior-layer scores</text>
-    <text x="256" y="268">Null logit = 0</text>
-    <text x="292" y="180">Token-level</text>
-    <text x="292" y="200">abstention</text>
+  <defs>
+    <g id="up" fill="#1d3443"><path d="M-2.4 17h4.8v22h-4.8z"/><path d="M0 0 9 18h-18z"/></g>
+  </defs>
+  <use href="#up" x="112" y="54"/>
+  <use href="#up" x="112" y="156"/>
+  <use href="#up" x="93" y="253"/>
+  <use href="#up" x="287" y="253"/>
+  <path d="M253 124H229" stroke="#086962" stroke-width="4.5" stroke-dasharray="6 3"/>
+  <path d="M213 124 231 115v18z" fill="#086962"/>
+  <g font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#273941">
+    <text x="112" y="31">Weighted history</text>
+    <text x="112" y="125">Depth routing weights</text>
+    <text x="314" y="116">Token-level</text><text x="314" y="135">abstention</text>
+    <text x="190" y="224">Softmax₁</text>
+    <text x="93" y="323">Prior-layer scores</text>
+    <text x="287" y="323">Null logit = 0</text>
   </g>
 </svg>

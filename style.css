@@ -30,9 +30,10 @@ h1{font:400 clamp(76px,7.8vw,108px)/1.05 Allura,"Brush Script MT",cursive;letter
 .section{display:grid;grid-template-columns:minmax(175px,22%) minmax(0,1fr);gap:32px;border-top:1px solid var(--line);padding:32px 0 34px}
 h2{font-weight:500;font-size:30px;line-height:1.15;letter-spacing:-.035em}
 h3{font-size:23px;line-height:1.2;font-weight:600;letter-spacing:-.024em}
-.entry-head{display:flex;justify-content:space-between;align-items:baseline;gap:6px 18px;flex-wrap:wrap}
+.entry-head{display:grid;grid-template-columns:minmax(0,1fr) fit-content(34%);align-items:start;column-gap:16px}
+.entry-head h3{overflow-wrap:anywhere}
 .date,.role{font-size:13px}
-.date{color:var(--muted);font-variant-numeric:tabular-nums}
+.date{justify-self:end;text-align:right;line-height:1.4;color:var(--muted);font-variant-numeric:tabular-nums}
 .role{color:var(--accent);font-weight:500;margin:4px 0 5px}
 .role:last-child{margin-bottom:0}
 .stats{display:flex;gap:25px;margin:15px 0 12px}
@@ -61,15 +62,17 @@ footer{display:flex;justify-content:space-between;border-top:1px solid var(--lin
 figure{margin:0;min-width:0}
 figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:7px}
 figcaption{margin-top:4px;font-size:12px;color:var(--muted)}
-.campus-entry{display:grid;grid-template-columns:126px minmax(0,1fr);gap:16px}
-.campus-entry>div{grid-column:-2/-1}
+.campus-list{display:grid;grid-template-columns:126px minmax(0,1fr);column-gap:16px;row-gap:20px}
+.campus-list .lab-logo{grid-column:1;grid-row:1}
+.campus-list article{grid-column:2}
+.campus-list article+article{border-top:1px solid #dee3df;padding-top:20px}
 .lab-logo{align-self:start}
 .lab-logo img{width:100%;height:auto;display:block;border-radius:4px;border:1px solid var(--line)}
 @media(max-width:920px){
  .illustrated{grid-template-columns:1fr;gap:12px}.illustrated figure{width:min(100%,330px)}
 }
 @media(max-width:620px){
- .campus-entry{grid-template-columns:1fr;gap:10px}.lab-logo{width:126px}
+ .campus-list{grid-template-columns:minmax(0,1fr);row-gap:10px}.campus-list article{grid-column:1}.lab-logo{width:126px}
 }
 @media(max-width:800px){
  .wrap{width:calc(100% - 48px)}.hero{gap:5%}.section{grid-template-columns:155px minmax(0,1fr);gap:20px}
@@ -80,7 +83,7 @@ figcaption{margin-top:4px;font-size:12px;color:var(--muted)}
  .hero-copy{display:contents}h1{grid-column:1;align-self:center;font-size:clamp(52px,13vw,78px);margin:0}
  .portrait{grid-column:2;grid-row:1;height:100px;align-self:center;object-position:58% 64%}
  .intro,.contacts{grid-column:1/-1}.intro{margin:15px 0 10px}.contacts{gap:6px 14px;font-size:13px}
- .section{grid-template-columns:1fr;gap:16px;padding:24px 0}h2{font-size:27px}h3{font-size:21px}.entry-head{display:block}.date{display:block;margin-top:3px}
+ .section{grid-template-columns:1fr;gap:16px;padding:24px 0}h2{font-size:27px}h3{font-size:21px}.entry-head{column-gap:8px}.date{font-size:12px}
  .job{grid-template-columns:36px minmax(0,1fr);gap:11px}.job>img{width:36px;height:36px;padding:3px}
  .entries>article+article{margin-top:15px;padding-top:15px}dl{grid-template-columns:1fr;gap:2px}dd+dt{margin-top:6px}
 }
@@ -92,7 +95,7 @@ figcaption{margin-top:4px;font-size:12px;color:var(--muted)}
  .hero-copy{display:block}.portrait{width:105px;height:119px;grid-column:auto;grid-row:auto}
  h1{font-size:34pt;margin:0 0 3px}.intro{margin:6px 0}.contacts,.project-access,.text-link{font-size:8.5pt}
  .section{display:block;padding:9px 0}.section h2{font-size:17pt;margin:0 0 6px}
- h3{font-size:12pt}.entry-head{display:flex;gap:8px}.date,.role{font-size:8.4pt}.role{margin:1px 0 3px}
+ h3{font-size:12pt}.entry-head{column-gap:8px}.date,.role{font-size:8.4pt}.role{margin:1px 0 3px}
  .stats{gap:15px;margin:4px 0}.stats>div{display:flex;align-items:baseline;gap:5px}.stats strong{font-size:13pt}.stats strong span,.stats small{font-size:9pt}
  .entries>article+article{border:0;margin-top:7px;padding-top:0}.job{grid-template-columns:30px 1fr;gap:9px}.job>img{width:28px;height:28px;padding:2px}
  article,.section h2{break-inside:avoid}.section h2{break-after:avoid}#projects{break-before:page;border:0;padding-top:0}
