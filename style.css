@@ -14,7 +14,6 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
 .mast-inner{min-height:70px;display:flex;align-items:center;gap:32px}
 .brand,.download,nav a{color:var(--ink);text-decoration:none}
 .brand{display:flex;align-items:center;gap:13px;font:500 22px var(--serif);margin-right:auto}
-.monogram{display:grid;place-items:center;background:var(--accent);color:var(--paper);width:36px;height:36px;font:500 19px var(--serif);letter-spacing:-1px}
 nav,.contacts,.project-access{display:flex;flex-wrap:wrap;align-items:center}
 nav{gap:26px;font-size:14px}
 nav a:hover,.download:hover{text-decoration:underline}
