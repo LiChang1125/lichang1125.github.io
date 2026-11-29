@@ -62,17 +62,8 @@ footer{display:flex;justify-content:space-between;border-top:1px solid var(--lin
 figure{margin:0;min-width:0}
 figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:7px}
 figcaption{margin-top:4px;font-size:12px;color:var(--muted)}
-.campus-list{display:grid;grid-template-columns:126px minmax(0,1fr);column-gap:16px;row-gap:20px}
-.campus-list .lab-logo{grid-column:1;grid-row:1}
-.campus-list article{grid-column:2}
-.campus-list article+article{border-top:1px solid #dee3df;padding-top:20px}
-.lab-logo{align-self:start}
-.lab-logo img{width:100%;height:auto;display:block;border-radius:4px;border:1px solid var(--line)}
 @media(max-width:920px){
  .illustrated{grid-template-columns:1fr;gap:12px}.illustrated figure{width:min(100%,330px)}
-}
-@media(max-width:620px){
- .campus-list{grid-template-columns:minmax(0,1fr);row-gap:10px}.campus-list article{grid-column:1}.lab-logo{width:126px}
 }
 @media(max-width:800px){
  .wrap{width:calc(100% - 48px)}.hero{gap:5%}.section{grid-template-columns:155px minmax(0,1fr);gap:20px}
