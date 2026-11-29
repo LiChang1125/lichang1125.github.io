@@ -53,7 +53,7 @@ dl{display:grid;grid-template-columns:105px minmax(0,1fr);gap:7px 10px}
 dt{font-weight:600;color:var(--ink)}
 footer{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:22px 0 32px;color:var(--muted);font-size:13px}
 .project>img.entry-icon{padding:0}
-.project .competition{font:500 .8em/1.45 "Noto Serif CJK SC","Songti SC","SimSun",serif;letter-spacing:0}
+.project .competition{display:block;font:500 14px/1.4 "DM Sans",Arial,sans-serif;letter-spacing:0;color:var(--muted);margin-bottom:3px}
 .project .entry-head{row-gap:3px}
 .project-notes p+p{margin-top:6px}
 .project-notes strong{color:var(--ink);font-size:.95em;font-weight:600}
@@ -61,14 +61,15 @@ footer{display:flex;justify-content:space-between;border-top:1px solid var(--lin
 figure{margin:0;min-width:0}
 figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:7px}
 figcaption{margin-top:4px;font-size:12px;color:var(--muted)}
-.lab-entry{display:grid;grid-template-columns:126px minmax(0,1fr);gap:16px}
+.campus-entry{display:grid;grid-template-columns:126px minmax(0,1fr);gap:16px}
+.campus-entry>div{grid-column:-2/-1}
 .lab-logo{align-self:start}
 .lab-logo img{width:100%;height:auto;display:block;border-radius:4px;border:1px solid var(--line)}
 @media(max-width:920px){
  .illustrated{grid-template-columns:1fr;gap:12px}.illustrated figure{width:min(100%,330px)}
 }
 @media(max-width:620px){
- .lab-entry{grid-template-columns:1fr;gap:10px}.lab-logo{width:126px}
+ .campus-entry{grid-template-columns:1fr;gap:10px}.lab-logo{width:126px}
 }
 @media(max-width:800px){
  .wrap{width:calc(100% - 48px)}.hero{gap:5%}.section{grid-template-columns:155px minmax(0,1fr);gap:20px}
